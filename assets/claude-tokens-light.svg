@@ -1,46 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Jetons Claude par mois : août 26 sortie (écrits par claude) 7,03 M, entrée 34,9 k, lecture de cache 3,43 Md, écriture de cache 38,0 M; sept. 26 sortie (écrits par claude) 37,9 M, entrée 350 k, lecture de cache 12,7 Md, écriture de cache 212 M; oct. 26 sortie (écrits par claude) 39,5 M, entrée 105 k, lecture de cache 12,5 Md, écriture de cache 328 M">
-<title>Jetons Claude par mois : août 26 sortie (écrits par claude) 7,03 M, entrée 34,9 k, lecture de cache 3,43 Md, écriture de cache 38,0 M; sept. 26 sortie (écrits par claude) 37,9 M, entrée 350 k, lecture de cache 12,7 Md, écriture de cache 212 M; oct. 26 sortie (écrits par claude) 39,5 M, entrée 105 k, lecture de cache 12,5 Md, écriture de cache 328 M</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Jetons Claude par mois : août 26 sortie (écrits par claude) 7,03 M, entrée 34,9 k, lecture de cache 3,43 Md, écriture de cache 38,0 M; sept. 26 sortie (écrits par claude) 37,9 M, entrée 350 k, lecture de cache 12,7 Md, écriture de cache 212 M; oct. 26 sortie (écrits par claude) 39,5 M, entrée 105 k, lecture de cache 12,5 Md, écriture de cache 328 M; nov. 26 sortie (écrits par claude) 34,4 M, entrée 102 k, lecture de cache 10,5 Md, écriture de cache 213 M">
+<title>Jetons Claude par mois : août 26 sortie (écrits par claude) 7,03 M, entrée 34,9 k, lecture de cache 3,43 Md, écriture de cache 38,0 M; sept. 26 sortie (écrits par claude) 37,9 M, entrée 350 k, lecture de cache 12,7 Md, écriture de cache 212 M; oct. 26 sortie (écrits par claude) 39,5 M, entrée 105 k, lecture de cache 12,5 Md, écriture de cache 328 M; nov. 26 sortie (écrits par claude) 34,4 M, entrée 102 k, lecture de cache 10,5 Md, écriture de cache 213 M</title>
 <rect width="1200" height="330" rx="18" fill="#f6f7f9"/>
 <text x="48.0" y="62.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#14161a" font-weight="700">Jetons par mois</text>
 <text x="48.0" y="90.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#5d6470">Une échelle par panneau, le mois en cours est en clair</text>
 <text x="48.0" y="132.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#14161a" font-weight="600">Sortie (écrits par Claude)</text>
-<text x="48.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">84,4 M sur la période</text>
+<text x="48.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">119 M sur la période</text>
 <line x1="48" x2="306" y1="278" y2="278" stroke="#dfe2e7" stroke-width="1"/>
-<path d="M77.0,278.0 L77.0,266.8 Q77.0,262.8 81.0,262.8 L101.0,262.8 Q105.0,262.8 105.0,266.8 L105.0,278.0 Z" fill="#1f9d6b"><title>août 26 : 7,03 M</title></path>
-<text x="91.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
-<path d="M163.0,278.0 L163.0,200.2 Q163.0,196.2 167.0,196.2 L187.0,196.2 Q191.0,196.2 191.0,200.2 L191.0,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 37,9 M</title></path>
-<text x="177.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
-<path d="M249.0,278.0 L249.0,196.7 Q249.0,192.7 253.0,192.7 L273.0,192.7 Q277.0,192.7 277.0,196.7 L277.0,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 39,5 M</title></path>
-<text x="263.0" y="184.7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">39,5 M</text>
-<text x="263.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M66.2,278.0 L66.2,266.8 Q66.2,262.8 70.2,262.8 L90.2,262.8 Q94.2,262.8 94.2,266.8 L94.2,278.0 Z" fill="#1f9d6b"><title>août 26 : 7,03 M</title></path>
+<text x="80.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
+<path d="M130.8,278.0 L130.8,200.2 Q130.8,196.2 134.8,196.2 L154.8,196.2 Q158.8,196.2 158.8,200.2 L158.8,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 37,9 M</title></path>
+<text x="144.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
+<path d="M195.2,278.0 L195.2,196.7 Q195.2,192.7 199.2,192.7 L219.2,192.7 Q223.2,192.7 223.2,196.7 L223.2,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 39,5 M</title></path>
+<text x="209.2" y="184.7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">39,5 M</text>
+<text x="209.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M259.8,278.0 L259.8,207.6 Q259.8,203.6 263.8,203.6 L283.8,203.6 Q287.8,203.6 287.8,207.6 L287.8,278.0 Z" fill="#1f9d6b"><title>nov. 26 : 34,4 M</title></path>
+<text x="273.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">nov.</text>
 <text x="322.0" y="132.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#14161a" font-weight="600">Entrée</text>
-<text x="322.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">490 k sur la période</text>
+<text x="322.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">592 k sur la période</text>
 <line x1="322" x2="580" y1="278" y2="278" stroke="#dfe2e7" stroke-width="1"/>
-<path d="M351.0,278.0 L351.0,272.6 Q351.0,268.6 355.0,268.6 L375.0,268.6 Q379.0,268.6 379.0,272.6 L379.0,278.0 Z" fill="#1f9d6b"><title>août 26 : 34,9 k</title></path>
-<text x="365.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
-<path d="M437.0,278.0 L437.0,187.4 Q437.0,183.4 441.0,183.4 L461.0,183.4 Q465.0,183.4 465.0,187.4 L465.0,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 350 k</title></path>
-<text x="451.0" y="175.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">350 k</text>
-<text x="451.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
-<path d="M523.0,278.0 L523.0,253.7 Q523.0,249.7 527.0,249.7 L547.0,249.7 Q551.0,249.7 551.0,253.7 L551.0,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 105 k</title></path>
-<text x="537.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M340.2,278.0 L340.2,272.6 Q340.2,268.6 344.2,268.6 L364.2,268.6 Q368.2,268.6 368.2,272.6 L368.2,278.0 Z" fill="#1f9d6b"><title>août 26 : 34,9 k</title></path>
+<text x="354.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
+<path d="M404.8,278.0 L404.8,187.4 Q404.8,183.4 408.8,183.4 L428.8,183.4 Q432.8,183.4 432.8,187.4 L432.8,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 350 k</title></path>
+<text x="418.8" y="175.4" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">350 k</text>
+<text x="418.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
+<path d="M469.2,278.0 L469.2,253.7 Q469.2,249.7 473.2,249.7 L493.2,249.7 Q497.2,249.7 497.2,253.7 L497.2,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 105 k</title></path>
+<text x="483.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M533.8,278.0 L533.8,254.5 Q533.8,250.5 537.8,250.5 L557.8,250.5 Q561.8,250.5 561.8,254.5 L561.8,278.0 Z" fill="#1f9d6b"><title>nov. 26 : 102 k</title></path>
+<text x="547.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">nov.</text>
 <text x="596.0" y="132.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#14161a" font-weight="600">Lecture de cache</text>
-<text x="596.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">28,6 Md sur la période</text>
+<text x="596.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">39,1 Md sur la période</text>
 <line x1="596" x2="854" y1="278" y2="278" stroke="#dfe2e7" stroke-width="1"/>
-<path d="M625.0,278.0 L625.0,257.3 Q625.0,253.3 629.0,253.3 L649.0,253.3 Q653.0,253.3 653.0,257.3 L653.0,278.0 Z" fill="#1f9d6b"><title>août 26 : 3,43 Md</title></path>
-<text x="639.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
-<path d="M711.0,278.0 L711.0,190.7 Q711.0,186.7 715.0,186.7 L735.0,186.7 Q739.0,186.7 739.0,190.7 L739.0,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 12,7 Md</title></path>
-<text x="725.0" y="178.7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">12,7 Md</text>
-<text x="725.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
-<path d="M797.0,278.0 L797.0,192.0 Q797.0,188.0 801.0,188.0 L821.0,188.0 Q825.0,188.0 825.0,192.0 L825.0,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 12,5 Md</title></path>
-<text x="811.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M614.2,278.0 L614.2,257.3 Q614.2,253.3 618.2,253.3 L638.2,253.3 Q642.2,253.3 642.2,257.3 L642.2,278.0 Z" fill="#1f9d6b"><title>août 26 : 3,43 Md</title></path>
+<text x="628.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
+<path d="M678.8,278.0 L678.8,190.7 Q678.8,186.7 682.8,186.7 L702.8,186.7 Q706.8,186.7 706.8,190.7 L706.8,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 12,7 Md</title></path>
+<text x="692.8" y="178.7" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">12,7 Md</text>
+<text x="692.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
+<path d="M743.2,278.0 L743.2,192.0 Q743.2,188.0 747.2,188.0 L767.2,188.0 Q771.2,188.0 771.2,192.0 L771.2,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 12,5 Md</title></path>
+<text x="757.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M807.8,278.0 L807.8,206.7 Q807.8,202.7 811.8,202.7 L831.8,202.7 Q835.8,202.7 835.8,206.7 L835.8,278.0 Z" fill="#1f9d6b"><title>nov. 26 : 10,5 Md</title></path>
+<text x="821.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">nov.</text>
 <text x="870.0" y="132.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#14161a" font-weight="600">Écriture de cache</text>
-<text x="870.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">578 M sur la période</text>
+<text x="870.0" y="152.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470">791 M sur la période</text>
 <line x1="870" x2="1128" y1="278" y2="278" stroke="#dfe2e7" stroke-width="1"/>
-<path d="M899.0,278.0 L899.0,271.7 Q899.0,267.7 903.0,267.7 L923.0,267.7 Q927.0,267.7 927.0,271.7 L927.0,278.0 Z" fill="#1f9d6b"><title>août 26 : 38,0 M</title></path>
-<text x="913.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
-<path d="M985.0,278.0 L985.0,224.7 Q985.0,220.7 989.0,220.7 L1009.0,220.7 Q1013.0,220.7 1013.0,224.7 L1013.0,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 212 M</title></path>
-<text x="999.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
-<path d="M1071.0,278.0 L1071.0,193.5 Q1071.0,189.5 1075.0,189.5 L1095.0,189.5 Q1099.0,189.5 1099.0,193.5 L1099.0,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 328 M</title></path>
-<text x="1085.0" y="181.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">328 M</text>
-<text x="1085.0" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M888.2,278.0 L888.2,271.7 Q888.2,267.7 892.2,267.7 L912.2,267.7 Q916.2,267.7 916.2,271.7 L916.2,278.0 Z" fill="#1f9d6b"><title>août 26 : 38,0 M</title></path>
+<text x="902.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">août 26</text>
+<path d="M952.8,278.0 L952.8,224.7 Q952.8,220.7 956.8,220.7 L976.8,220.7 Q980.8,220.7 980.8,224.7 L980.8,278.0 Z" fill="#1f9d6b"><title>sept. 26 : 212 M</title></path>
+<text x="966.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">sept.</text>
+<path d="M1017.2,278.0 L1017.2,193.5 Q1017.2,189.5 1021.2,189.5 L1041.2,189.5 Q1045.2,189.5 1045.2,193.5 L1045.2,278.0 Z" fill="#1f9d6b"><title>oct. 26 : 328 M</title></path>
+<text x="1031.2" y="181.5" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#14161a" text-anchor="middle">328 M</text>
+<text x="1031.2" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">oct.</text>
+<path d="M1081.8,278.0 L1081.8,224.5 Q1081.8,220.5 1085.8,220.5 L1105.8,220.5 Q1109.8,220.5 1109.8,224.5 L1109.8,278.0 Z" fill="#1f9d6b"><title>nov. 26 : 213 M</title></path>
+<text x="1095.8" y="298.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#5d6470" text-anchor="middle">nov.</text>
 </svg>
