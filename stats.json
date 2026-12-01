@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-01T10:28:16Z",
+  "generated_at": "2026-12-01T21:05:19Z",
   "profile": {
     "login": "LouisLanganay",
     "name": "LouisL",
@@ -9,24 +9,18 @@
     "years_on_github": 4
   },
   "totals": {
-    "public_repos": 23,
-    "original_public_repos": 21,
+    "public_repos": 24,
+    "original_public_repos": 22,
     "stars": 40,
-    "contributions_last_12_months": 5832
+    "contributions_last_12_months": 7272
   },
   "contributions": {
-    "from": "2025-11-01",
-    "to": "2026-10-31",
-    "total": 5832,
-    "public": 147,
-    "private": 5685,
+    "from": "2025-12-01",
+    "to": "2026-11-30",
+    "total": 7272,
+    "public": 239,
+    "private": 7033,
     "months": [
-      {
-        "month": "2025-11",
-        "total": 20,
-        "public": 0,
-        "private": 20
-      },
       {
         "month": "2025-12",
         "total": 123,
@@ -89,9 +83,15 @@
       },
       {
         "month": "2026-10",
-        "total": 1766,
+        "total": 2232,
         "public": 96,
-        "private": 1670
+        "private": 2136
+      },
+      {
+        "month": "2026-11",
+        "total": 994,
+        "public": 92,
+        "private": 902
       }
     ]
   },
@@ -100,31 +100,31 @@
     "items": [
       {
         "name": "TypeScript",
-        "percent": 42.2
+        "percent": 42.4
       },
       {
         "name": "C",
-        "percent": 24.9
+        "percent": 19.3
+      },
+      {
+        "name": "Svelte",
+        "percent": 6.8
       },
       {
         "name": "C++",
-        "percent": 8.6
+        "percent": 6.7
       },
       {
         "name": "Kotlin",
-        "percent": 8.5
+        "percent": 6.6
       },
       {
-        "name": "Python",
-        "percent": 4.4
-      },
-      {
-        "name": "JavaScript",
-        "percent": 3.5
+        "name": "Rust",
+        "percent": 5.4
       },
       {
         "name": "Other",
-        "percent": 7.8
+        "percent": 12.7
       }
     ]
   },
