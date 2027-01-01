@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="432" viewBox="0 0 1200 432" role="img" aria-label="Langages des dépôts publics, part en octets : TypeScript 42,4 %, C 19,3 %, Svelte 6,8 %, C++ 6,7 %, Kotlin 6,6 %, Rust 5,4 %, Autres 12,7 %">
-<title>Langages des dépôts publics, part en octets : TypeScript 42,4 %, C 19,3 %, Svelte 6,8 %, C++ 6,7 %, Kotlin 6,6 %, Rust 5,4 %, Autres 12,7 %</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="432" viewBox="0 0 1200 432" role="img" aria-label="Langages des dépôts publics, part en octets : TypeScript 42,7 %, C 19,5 %, Svelte 6,8 %, C++ 6,8 %, Kotlin 6,7 %, Rust 5,4 %, Autres 12,1 %">
+<title>Langages des dépôts publics, part en octets : TypeScript 42,7 %, C 19,5 %, Svelte 6,8 %, C++ 6,8 %, Kotlin 6,7 %, Rust 5,4 %, Autres 12,1 %</title>
 <rect width="1200" height="432" rx="18" fill="#0f1115"/>
 <text x="48.0" y="62.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" fill="#f2f3f5" font-weight="700">Langages</text>
-<text x="48.0" y="90.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#9aa1ad">Part en octets, 22 dépôts publics non forkés</text>
+<text x="48.0" y="90.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#9aa1ad">Part en octets, 21 dépôts publics non forkés</text>
 <text x="184.0" y="141.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#f2f3f5" text-anchor="end">TypeScript</text>
-<path d="M200.0,128.0 L908.7,128.0 Q912.7,128.0 912.7,132.0 L912.7,140.0 Q912.7,144.0 908.7,144.0 L200.0,144.0 Z" fill="#2fa877"><title>TypeScript : 42,4 %</title></path>
-<text x="922.7" y="141.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">42,4 %</text>
+<path d="M200.0,128.0 L914.0,128.0 Q918.0,128.0 918.0,132.0 L918.0,140.0 Q918.0,144.0 914.0,144.0 L200.0,144.0 Z" fill="#2fa877"><title>TypeScript : 42,7 %</title></path>
+<text x="928.0" y="141.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">42,7 %</text>
 <text x="184.0" y="177.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#f2f3f5" text-anchor="end">C</text>
-<path d="M200.0,164.0 L521.0,164.0 Q525.0,164.0 525.0,168.0 L525.0,176.0 Q525.0,180.0 521.0,180.0 L200.0,180.0 Z" fill="#2fa877"><title>C : 19,3 %</title></path>
-<text x="535.0" y="177.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">19,3 %</text>
+<path d="M200.0,164.0 L523.4,164.0 Q527.4,164.0 527.4,168.0 L527.4,176.0 Q527.4,180.0 523.4,180.0 L200.0,180.0 Z" fill="#2fa877"><title>C : 19,5 %</title></path>
+<text x="537.4" y="177.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">19,5 %</text>
 <text x="184.0" y="213.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#f2f3f5" text-anchor="end">Svelte</text>
-<path d="M200.0,200.0 L309.9,200.0 Q313.9,200.0 313.9,204.0 L313.9,212.0 Q313.9,216.0 309.9,216.0 L200.0,216.0 Z" fill="#2fa877"><title>Svelte : 6,8 %</title></path>
-<text x="323.9" y="213.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">6,8 %</text>
+<path d="M200.0,200.0 L310.7,200.0 Q314.7,200.0 314.7,204.0 L314.7,212.0 Q314.7,216.0 310.7,216.0 L200.0,216.0 Z" fill="#2fa877"><title>Svelte : 6,8 %</title></path>
+<text x="324.7" y="213.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">6,8 %</text>
 <text x="184.0" y="249.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#f2f3f5" text-anchor="end">C++</text>
-<path d="M200.0,236.0 L308.8,236.0 Q312.8,236.0 312.8,240.0 L312.8,248.0 Q312.8,252.0 308.8,252.0 L200.0,252.0 Z" fill="#2fa877"><title>C++ : 6,7 %</title></path>
-<text x="322.8" y="249.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">6,7 %</text>
+<path d="M200.0,236.0 L309.6,236.0 Q313.6,236.0 313.6,240.0 L313.6,248.0 Q313.6,252.0 309.6,252.0 L200.0,252.0 Z" fill="#2fa877"><title>C++ : 6,8 %</title></path>
+<text x="323.6" y="249.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">6,8 %</text>
 <text x="184.0" y="285.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#f2f3f5" text-anchor="end">Kotlin</text>
-<path d="M200.0,272.0 L307.4,272.0 Q311.4,272.0 311.4,276.0 L311.4,284.0 Q311.4,288.0 307.4,288.0 L200.0,288.0 Z" fill="#2fa877"><title>Kotlin : 6,6 %</title></path>
-<text x="321.4" y="285.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">6,6 %</text>
+<path d="M200.0,272.0 L308.2,272.0 Q312.2,272.0 312.2,276.0 L312.2,284.0 Q312.2,288.0 308.2,288.0 L200.0,288.0 Z" fill="#2fa877"><title>Kotlin : 6,7 %</title></path>
+<text x="322.2" y="285.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">6,7 %</text>
 <text x="184.0" y="321.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#f2f3f5" text-anchor="end">Rust</text>
-<path d="M200.0,308.0 L286.4,308.0 Q290.4,308.0 290.4,312.0 L290.4,320.0 Q290.4,324.0 286.4,324.0 L200.0,324.0 Z" fill="#2fa877"><title>Rust : 5,4 %</title></path>
-<text x="300.4" y="321.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">5,4 %</text>
+<path d="M200.0,308.0 L287.1,308.0 Q291.1,308.0 291.1,312.0 L291.1,320.0 Q291.1,324.0 287.1,324.0 L200.0,324.0 Z" fill="#2fa877"><title>Rust : 5,4 %</title></path>
+<text x="301.1" y="321.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">5,4 %</text>
 <text x="184.0" y="357.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#9aa1ad" text-anchor="end">Autres</text>
-<path d="M200.0,344.0 L409.9,344.0 Q413.9,344.0 413.9,348.0 L413.9,356.0 Q413.9,360.0 409.9,360.0 L200.0,360.0 Z" fill="#5d6470"><title>Autres : 12,7 %</title></path>
-<text x="423.9" y="357.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">12,7 %</text>
+<path d="M200.0,344.0 L399.0,344.0 Q403.0,344.0 403.0,348.0 L403.0,356.0 Q403.0,360.0 399.0,360.0 L200.0,360.0 Z" fill="#5d6470"><title>Autres : 12,1 %</title></path>
+<text x="413.0" y="357.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#f2f3f5">12,1 %</text>
 <line x1="200" x2="200" y1="120" y2="368" stroke="#262a31" stroke-width="1"/>
 <text x="48.0" y="404.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#9aa1ad" letter-spacing="1">MIS À JOUR CHAQUE MOIS PAR GITHUB ACTIONS</text>
 </svg>
